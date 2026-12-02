@@ -1,0 +1,1170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- meta tags -->
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Company Profile & Corporate Brochure of AYTAC Global Educational Solutions Pvt. Ltd. — School Establishment, School Improvement, Management & Education Solutions.">
+    <meta name="keywords"
+        content="AYTAC profile, AYTAC Global Educational Solutions, school establishment, school improvement, school management consultancy, CBSE, ICSE, Cambridge, IB">
+
+    <!-- title -->
+    <title>Company Profile | AYTAC Global Educational Solutions Pvt. Ltd.</title>
+
+    <!-- favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/img/logo/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/img/logo/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/logo/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/img/logo/favicon-16x16.png">
+    <link rel="manifest" href="assets/img/logo/site.webmanifest">
+
+    <!-- css -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/all-fontawesome.min.css">
+    <link rel="stylesheet" href="assets/css/animate.min.css">
+    <link rel="stylesheet" href="assets/css/magnific-popup.min.css">
+    <link rel="stylesheet" href="assets/css/owl.carousel.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <style>
+        .profile-brochure-pill {
+            display: inline-flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 8px 14px;
+            padding: 10px 18px;
+            border-radius: 50px;
+            background: rgba(17, 110, 99, 0.08);
+            border: 1px solid rgba(17, 110, 99, 0.22);
+            color: var(--theme-color);
+            font-weight: 700;
+            font-size: 13.5px;
+            letter-spacing: 0.4px;
+            margin-bottom: 16px;
+        }
+        .profile-vm-card {
+            height: 100%;
+            padding: 34px 30px;
+            border-radius: 20px 20px 20px 0;
+            background: var(--color-white);
+            box-shadow: var(--box-shadow);
+            border-top: 4px solid var(--theme-color);
+            transition: var(--transition);
+        }
+        .profile-vm-card.is-mission {
+            border-top-color: var(--theme-color2);
+        }
+        .profile-vm-card:hover {
+            transform: translateY(-4px);
+        }
+        .profile-vm-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 16px;
+            display: grid;
+            place-items: center;
+            background: rgba(17, 110, 99, 0.1);
+            color: var(--theme-color);
+            font-size: 26px;
+            margin-bottom: 18px;
+        }
+        .profile-vm-card.is-mission .profile-vm-icon {
+            background: rgba(253, 163, 27, 0.14);
+            color: var(--theme-color2);
+        }
+        .profile-service-card {
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            padding: 26px 24px;
+            border-radius: 18px 18px 18px 0;
+            background: var(--color-white);
+            box-shadow: var(--box-shadow);
+            border: 1px solid rgba(17, 110, 99, 0.1);
+            transition: var(--transition);
+        }
+        .profile-service-card:hover {
+            transform: translateY(-4px);
+            border-color: var(--theme-color);
+        }
+        .profile-service-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 14px;
+        }
+        .profile-service-num {
+            display: inline-grid;
+            place-items: center;
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            background: var(--theme-color);
+            color: #ffffff;
+            font-weight: 800;
+            font-size: 14px;
+            flex-shrink: 0;
+        }
+        .profile-service-badge {
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.7px;
+            padding: 4px 10px;
+            border-radius: 50px;
+            background: rgba(253, 163, 27, 0.15);
+            color: #b46900;
+        }
+        .profile-service-card h4 {
+            font-size: 18.5px;
+            margin-bottom: 10px;
+            color: var(--color-dark);
+        }
+        .profile-service-card p {
+            flex: 1;
+            margin-bottom: 14px;
+            font-size: 14.5px;
+            line-height: 1.65;
+            color: var(--body-text-color);
+        }
+        .profile-service-link {
+            font-size: 14px;
+            font-weight: 700;
+            color: var(--theme-color);
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .profile-service-link:hover {
+            color: var(--theme-color2);
+        }
+        .profile-stage-card {
+            height: 100%;
+            padding: 28px 24px;
+            border-radius: 20px;
+            background: linear-gradient(145deg, #0b2442 0%, #114357 100%);
+            color: #ffffff;
+            box-shadow: var(--box-shadow);
+        }
+        .profile-stage-card .stage-tag {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 50px;
+            background: rgba(253, 163, 27, 0.2);
+            color: var(--theme-color2);
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            margin-bottom: 12px;
+        }
+        .profile-stage-card h4 {
+            color: #ffffff;
+            margin-bottom: 12px;
+        }
+        .profile-stage-card p {
+            color: rgba(255, 255, 255, 0.86);
+            font-size: 14.5px;
+            line-height: 1.65;
+            margin-bottom: 14px;
+        }
+        .profile-stage-list {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+        .profile-stage-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 9px;
+            color: rgba(255, 255, 255, 0.92);
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
+        .profile-stage-list li i {
+            color: var(--theme-color2);
+            margin-top: 4px;
+            flex-shrink: 0;
+        }
+        .profile-list-card {
+            height: 100%;
+            padding: 32px 28px;
+            border-radius: 20px 20px 20px 0;
+            background: var(--color-white);
+            box-shadow: var(--box-shadow);
+        }
+        .profile-list-card h3 {
+            margin-bottom: 18px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid rgba(17, 110, 99, 0.15);
+            color: var(--color-dark);
+        }
+        .profile-check-list {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+        .profile-check-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 10px 0;
+            border-bottom: 1px dashed rgba(0, 0, 0, 0.08);
+            font-size: 15.5px;
+            line-height: 1.55;
+            color: var(--color-dark);
+        }
+        .profile-check-list li:last-child {
+            border-bottom: 0;
+        }
+        .profile-check-list li i {
+            color: var(--theme-color);
+            font-size: 17px;
+            margin-top: 4px;
+            flex-shrink: 0;
+        }
+        .profile-contact-table-card {
+            background: var(--color-white);
+            border-radius: 20px;
+            padding: 34px 30px;
+            box-shadow: var(--box-shadow);
+            border: 1px solid rgba(17, 110, 99, 0.14);
+        }
+        .profile-contact-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+            margin-top: 22px;
+        }
+        @media (max-width: 767px) {
+            .profile-contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        .profile-contact-cell {
+            padding: 16px 18px;
+            border-radius: 14px;
+            background: #f4f8fb;
+            border: 1px solid rgba(17, 110, 99, 0.12);
+        }
+        .profile-contact-cell.is-full {
+            grid-column: 1 / -1;
+        }
+        .profile-contact-cell span {
+            display: block;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            color: var(--theme-color);
+            margin-bottom: 4px;
+        }
+        .profile-contact-cell p,
+        .profile-contact-cell a {
+            margin: 0;
+            font-size: 15.5px;
+            font-weight: 600;
+            color: var(--color-dark);
+            word-break: break-word;
+        }
+        .profile-contact-cell a:hover {
+            color: var(--theme-color);
+        }
+        .profile-closing-motto {
+            margin-top: 22px;
+            padding: 16px 20px;
+            border-radius: 14px;
+            background: rgba(17, 110, 99, 0.08);
+            text-align: center;
+            font-style: italic;
+            font-weight: 700;
+            color: var(--theme-color);
+            font-size: 16.5px;
+        }
+        /* Tighter vertical spacing on Profile page */
+        .site-breadcrumb + .about-area {
+            padding-top: 0;
+            padding-bottom: 40px;
+        }
+        main.main > .py-120,
+        main.main > .bg.py-120,
+        main.main > .choose-area.pt-80.pb-80,
+        main.main > .counter-area.pb-60.pt-60 {
+            padding-top: 40px;
+            padding-bottom: 40px;
+        }
+        main.main .site-heading {
+            margin-bottom: 28px;
+        }
+        @media (max-width: 767px) {
+            .site-breadcrumb + .about-area {
+                padding-top: 0;
+                padding-bottom: 30px;
+            }
+            main.main > .py-120,
+            main.main > .bg.py-120,
+            main.main > .choose-area.pt-80.pb-80,
+            main.main > .counter-area.pb-60.pt-60 {
+                padding-top: 30px;
+                padding-bottom: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- preloader -->
+    <div class="preloader">
+        <div class="loader-book">
+            <div class="loader-book-page"></div>
+            <div class="loader-book-page"></div>
+            <div class="loader-book-page"></div>
+        </div>
+    </div>
+    <!-- preloader end -->
+
+
+    <!-- header area -->
+    <header class="header">
+        <!-- header top -->
+        <div class="header-top">
+            <div class="container">
+                <div class="header-top-wrap">
+                    <div class="header-top-left">
+                        <div class="header-top-social">
+                            <span>Follow Us: </span>
+                            <a href="https://www.facebook.com/profile.php?id=61563606106497"><i
+                                    class="fab fa-facebook-f"></i></a>
+                            <a href="https://www.instagram.com/aytacglobaleducational/"><i
+                                    class="fab fa-instagram"></i></a>
+                            <a href="https://www.linkedin.com/in/aytac-global-educational-solutions-1118112ba"><i
+                                    class="fab fa-linkedin-in"></i></a>
+                            <a href="https://twitter.com/aytacages"><i class="fab fa-x-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="header-top-right">
+                        <div class="header-top-contact">
+                            <ul>
+                                <li>
+                                    <a href="#"><i class="far fa-location-dot"></i>Basaweshwaranagar, Bangalore
+                                        560079</a>
+                                </li>
+                                <li>
+                                    <a href="mailto:info@aytac.in"><i class="far fa-envelopes"></i>info@aytac.in</a>
+                                </li>
+                                <li>
+                                    <a href="tel:+917019801024"><i class="far fa-phone-volume"></i>+91 70198 01024</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="main-navigation">
+            <nav class="navbar navbar-expand-lg">
+                <div class="container-fluid position-relative">
+                    <a class="navbar-brand" href="index.html">
+                        <img src="assets/img/logo.png" alt="logo">
+                        <h1>AYTAC Global <br> Educational Solutions Pvt.&nbsp;Ltd.</h1>
+                    </a>
+                    <div class="mobile-menu-right">
+                        <div class="search-btn">
+                            <a href="https://wa.me/917019801024" class="nav-right-link search-box-outer"><i
+                                    class="fab fa-whatsapp"></i></a>
+                        </div>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#main_nav" aria-expanded="false" aria-label="Toggle navigation">
+                            <span class="navbar-toggler-mobile-icon"><i class="far fa-bars"></i></span>
+                        </button>
+                    </div>
+                    <div class="collapse navbar-collapse" id="main_nav">
+                        <ul class="navbar-nav">
+                            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                            <li class="nav-item"><a class="nav-link active" href="profile.html">Profile</a></li>
+                            <li class="nav-item mega-menu dropdown">
+                                <a class="nav-link dropdown-toggle" href="services.html" data-bs-toggle="dropdown">Services</a>
+                                <div class="dropdown-menu fade-down">
+                                    <div class="mega-content">
+                                        <div class="container-fluid">
+                                            <div class="row">
+                                                <div class="col-12 col-sm-4 col-md-3">
+                                                    <h5>About</h5>
+                                                    <div class="menu-about">
+                                                        <a href="#" class="menu-about-logo"><img
+                                                                src="assets/img/logo.png" alt=""></a>
+                                                        <p>Aytac works closely with Educational stakeholders, to help
+                                                            them bring their visions of starting educational
+                                                            Institutions. We offer personalised services to ensure every
+                                                            aspect of the process meets the clients needs.</p>
+                                                    </div>
+                                                </div>
+                                                <div class="col-12 col-sm-8 col-md-9">
+                                                    <h5>Our Services</h5>
+                                                    <ul class="mega-menu-item">
+                                                        <li><a class="dropdown-item" href="1.html">School Establishment</a></li>
+                                                        <li><a class="dropdown-item" href="2.html">School Improvement</a></li>
+                                                        <li><a class="dropdown-item" href="3.html">School Management</a></li>
+                                                        <li><a class="dropdown-item" href="4.html">School Affiliation</a></li>
+                                                        <li><a class="dropdown-item" href="11.html">School Trip</a></li>
+                                                        <li><a class="dropdown-item" href="12.html">Educational Software (ERP)</a></li>
+                                                        <li><a class="dropdown-item" href="13.html">Robotic Classes</a></li>
+                                                        <li><a class="dropdown-item" href="5.html">New School Turn-key Project</a></li>
+                                                        <li><a class="dropdown-item" href="6.html">School Training Support</a></li>
+                                                        <li><a class="dropdown-item" href="8.html">Teacher Recruitment Service</a></li>
+                                                        <li><a class="dropdown-item" href="9.html">School Audit and Compliance</a></li>
+                                                        <li><a class="dropdown-item" href="7.html">School Project Finance</a></li>
+                                                        <li><a class="dropdown-item" href="10.html">Branding and Marketing</a></li>
+                                                        <li><a class="dropdown-item" href="14.html">Education Institutions Insurance</a></li>
+                                                        <li><a class="dropdown-item" href="school-licensing.html">School Licensing</a></li>
+                                                        <li><a class="dropdown-item" href="15.html">Other Services</a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="nav-item"><a class="nav-link" href="careers.html">Careers</a></li>
+                            <li class="nav-item"><a class="nav-link" href="blog.html">News &amp; Blog</a></li>
+                            <li class="nav-item"><a class="nav-link" href="faq.html">FAQ's</a></li>
+                            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        </ul>
+                        <div class="nav-right">
+                            <div class="search-btn">
+                                <a href="https://wa.me/917019801024" class="nav-right-link search-box-outer"><i
+                                        class="fab fa-whatsapp"></i></a>
+                            </div>
+                            <div class="nav-right-btn">
+                                <a href="contact.html" class="theme-btn"><span class="fal fa-pencil"></span>Meet Our Experts</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <!-- header area end -->
+
+
+    <main class="main">
+
+        <!-- breadcrumb / hero banner -->
+        <div class="site-breadcrumb" style="background: url(assets/img/breadcrumb/01.jpg)">
+            <div class="container">
+                <h2 class="breadcrumb-title">Company Profile</h2>
+                <ul class="breadcrumb-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="active">Profile</li>
+                </ul>
+            </div>
+        </div>
+        <!-- breadcrumb end -->
+
+        <!-- company overview area -->
+        <div class="about-area py-120">
+            <div class="container">
+                <div class="row g-4 align-items-center">
+                    <div class="col-lg-6">
+                        <div class="about-left wow fadeInLeft" data-wow-delay=".2s">
+                            <div class="about-img">
+                                <div class="row g-4">
+                                    <div class="col-md-6">
+                                        <img class="img-1" src="assets/img/about/01.jpg" alt="AYTAC School Consultancy">
+                                        <div class="about-experience mt-4">
+                                            <div class="about-experience-icon">
+                                                <img src="assets/img/icon/exchange-idea.svg" alt="">
+                                            </div>
+                                            <b class="text-start">Turning Educational <br>Vision into Reality</b>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <img class="img-2 img-logo" src="assets/img/logo.png" alt="AYTAC Global Educational Solutions Pvt. Ltd. logo">
+                                        <img class="img-3 mt-4" src="assets/img/about/03.jpg" alt="Future-ready learning environments">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="about-right wow fadeInRight" data-wow-delay=".2s">
+                            <div class="profile-brochure-pill">
+                                <i class="far fa-file-certificate"></i>
+                                <span>COMPANY PROFILE &amp; CORPORATE BROCHURE</span>
+                            </div>
+                            <div class="site-heading mb-3">
+                                <span class="site-title-tagline"><i class="far fa-book-open-reader"></i> Company Overview</span>
+                                <h2 class="site-title">
+                                    AYTAC Global Educational Solutions <span>Pvt. Ltd.</span>
+                                </h2>
+                            </div>
+                            <p class="about-text mb-3">
+                                <strong>School Establishment | School Improvement | Management &amp; Education Solutions</strong>
+                            </p>
+                            <p class="about-text mb-3">
+                                AYTAC Global Educational Solutions Pvt. Ltd. (AYTAC) is an education consultancy supporting education entrepreneurs, school promoters and existing educational institutions. We help turn ideas for new schools into workable projects and support established institutions in strengthening their academic, operational and management practices.
+                            </p>
+                            <p class="about-text mb-4">
+                                Our approach is collaborative and tailored: understand the institution’s vision, assess its requirements, plan the work, identify potential challenges and support implementation. Our aim is to help clients build well-planned, sustainable and future-ready learning environments.
+                            </p>
+                            <div class="row g-3 mb-4">
+                                <div class="col-sm-6">
+                                    <div class="counter-box">
+                                        <div class="icon">
+                                            <img src="assets/img/icon/course.svg" alt="">
+                                        </div>
+                                        <div>
+                                            <span class="counter text-dark" data-count="+" data-to="40" data-speed="2500">40</span>
+                                            <h6 class="title text-dark">+ Years Collective Advisory Experience</h6>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <div class="about-quote">
+                                        <p>End-to-end support from concept planning to school setup, affiliation, staffing, ERP and growth.</p>
+                                        <i class="far fa-quote-right"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="about-bottom">
+                                <a href="contact.html" class="theme-btn">Consult Our Experts <i class="fas fa-arrow-right-long"></i></a>
+                                <div class="about-phone">
+                                    <div class="icon"><i class="fal fa-headset"></i></div>
+                                    <div class="number">
+                                        <span>Main Mobile</span>
+                                        <h6><a href="tel:+917019801024">+91 70198 01024</a></h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- company overview end -->
+
+        <!-- vision & mission area -->
+        <div class="bg py-120">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-7 mx-auto">
+                        <div class="site-heading text-center">
+                            <span class="site-title-tagline"><i class="far fa-book-open-reader"></i> Purpose &amp; Direction</span>
+                            <h2 class="site-title">Our Vision <span>&amp; Mission</span></h2>
+                            <p>Guiding education promoters and school leadership teams to create sustainable, high-trust institutions.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <div class="profile-vm-card wow fadeInUp" data-wow-delay=".15s">
+                            <div class="profile-vm-icon">
+                                <i class="far fa-eye"></i>
+                            </div>
+                            <h3 class="mb-3">Our Vision</h3>
+                            <p style="font-size: 16px; line-height: 1.75;">
+                                To contribute to a stronger education ecosystem by helping institutions create meaningful, effective and future-ready learning environments.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="profile-vm-card is-mission wow fadeInUp" data-wow-delay=".25s">
+                            <div class="profile-vm-icon">
+                                <i class="far fa-bullseye-arrow"></i>
+                            </div>
+                            <h3 class="mb-3">Our Mission</h3>
+                            <p style="font-size: 16px; line-height: 1.75;">
+                                To provide practical, end-to-end and need-based consultancy that helps education promoters establish, improve and manage schools with clarity, confidence and a focus on quality.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- vision & mission end -->
+
+        <!-- our services (brochure + website school profile services) -->
+        <div class="py-120">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 mx-auto">
+                        <div class="site-heading text-center">
+                            <span class="site-title-tagline"><i class="far fa-book-open-reader"></i> Complete Service Portfolio</span>
+                            <h2 class="site-title">Our <span>Services</span></h2>
+                            <p>Core consultancy services from the AYTAC Corporate Brochure alongside specialized school profile, licensing, compliance, and digital administration solutions across our website.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="profile-service-card">
+                            <div class="profile-service-head">
+                                <span class="profile-service-num">01</span>
+                                <span class="profile-service-badge">Core Brochure</span>
+                            </div>
+                            <h4>School Establishment &amp; Turnkey Projects</h4>
+                            <p>Planning and end-to-end guidance for setting up preschools and K–12 schools, including support for national and international curriculum pathways.</p>
+                            <a href="1.html" class="profile-service-link">Explore School Establishment <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="profile-service-card">
+                            <div class="profile-service-head">
+                                <span class="profile-service-num">02</span>
+                                <span class="profile-service-badge">Core Brochure</span>
+                            </div>
+                            <h4>School Affiliation Guidance</h4>
+                            <p>Support in understanding and preparing for affiliation requirements for boards and curricula such as CBSE, ICSE, Cambridge and IB. Affiliation decisions remain with the respective authorities.</p>
+                            <a href="4.html" class="profile-service-link">Explore School Affiliation <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="profile-service-card">
+                            <div class="profile-service-head">
+                                <span class="profile-service-num">03</span>
+                                <span class="profile-service-badge">Core Brochure</span>
+                            </div>
+                            <h4>School Improvement</h4>
+                            <p>Review and improvement support for academics, infrastructure, staff development, systems, school positioning and admissions.</p>
+                            <a href="2.html" class="profile-service-link">Explore School Improvement <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="profile-service-card">
+                            <div class="profile-service-head">
+                                <span class="profile-service-num">04</span>
+                                <span class="profile-service-badge">Core Brochure</span>
+                            </div>
+                            <h4>School Management Support</h4>
+                            <p>Guidance to strengthen academic administration, operational processes, institutional systems and management practices.</p>
+                            <a href="3.html" class="profile-service-link">Explore School Management <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="profile-service-card">
+                            <div class="profile-service-head">
+                                <span class="profile-service-num">05</span>
+                                <span class="profile-service-badge">Core Brochure</span>
+                            </div>
+                            <h4>Feasibility &amp; Project Planning</h4>
+                            <p>Project feasibility studies and planning support to help promoters evaluate requirements, opportunities and implementation considerations.</p>
+                            <a href="5.html" class="profile-service-link">Explore Turn-Key Planning <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="profile-service-card">
+                            <div class="profile-service-head">
+                                <span class="profile-service-num">06</span>
+                                <span class="profile-service-badge">Core Brochure</span>
+                            </div>
+                            <h4>School Project Finance Support</h4>
+                            <p>Guidance related to project finance planning and understanding funding requirements.</p>
+                            <a href="7.html" class="profile-service-link">Explore Project Finance <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="profile-service-card">
+                            <div class="profile-service-head">
+                                <span class="profile-service-num">07</span>
+                                <span class="profile-service-badge">Core Brochure</span>
+                            </div>
+                            <h4>Teacher Recruitment &amp; Training</h4>
+                            <p>Support with sourcing and selection of teaching talent, along with training and professional development initiatives.</p>
+                            <a href="8.html" class="profile-service-link">Explore Recruitment &amp; Training <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="profile-service-card">
+                            <div class="profile-service-head">
+                                <span class="profile-service-num">08</span>
+                                <span class="profile-service-badge">Core Brochure</span>
+                            </div>
+                            <h4>Branding &amp; Marketing</h4>
+                            <p>Support to develop institutional identity, communicate strengths and improve outreach to prospective families.</p>
+                            <a href="10.html" class="profile-service-link">Explore Branding &amp; Marketing <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="profile-service-card">
+                            <div class="profile-service-head">
+                                <span class="profile-service-num">09</span>
+                                <span class="profile-service-badge">Core Brochure</span>
+                            </div>
+                            <h4>Education Software &amp; ERP</h4>
+                            <p>Technology-enabled support for school operations, communication and administration.</p>
+                            <a href="12.html" class="profile-service-link">Explore Smart Education ERP <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="profile-service-card">
+                            <div class="profile-service-head">
+                                <span class="profile-service-num">10</span>
+                                <span class="profile-service-badge">Core Brochure</span>
+                            </div>
+                            <h4>Robotics &amp; STEM Learning</h4>
+                            <p>Robotics, coding and emerging-technology learning initiatives for students.</p>
+                            <a href="13.html" class="profile-service-link">Explore Robotic Classes <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="profile-service-card">
+                            <div class="profile-service-head">
+                                <span class="profile-service-num">11</span>
+                                <span class="profile-service-badge">Core Brochure</span>
+                            </div>
+                            <h4>School Trips &amp; Educational Tours</h4>
+                            <p>Curriculum-linked educational outings and learning experiences.</p>
+                            <a href="11.html" class="profile-service-link">Explore School Trips <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="profile-service-card">
+                            <div class="profile-service-head">
+                                <span class="profile-service-num">12</span>
+                                <span class="profile-service-badge">School Profile</span>
+                            </div>
+                            <h4>School Licensing &amp; Regulatory Approvals</h4>
+                            <p>Assistance in obtaining government recognition, state education NOCs, building and fire safety clearances, and statutory operational approvals.</p>
+                            <a href="school-licensing.html" class="profile-service-link">Explore School Licensing <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="profile-service-card">
+                            <div class="profile-service-head">
+                                <span class="profile-service-num">13</span>
+                                <span class="profile-service-badge">School Profile</span>
+                            </div>
+                            <h4>School Audit &amp; Compliance</h4>
+                            <p>Independent audits covering academics, teacher qualifications, RTE norms, child protection, infrastructure safety, and inspection readiness.</p>
+                            <a href="9.html" class="profile-service-link">Explore Audit &amp; Compliance <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="profile-service-card">
+                            <div class="profile-service-head">
+                                <span class="profile-service-num">14</span>
+                                <span class="profile-service-badge">School Profile</span>
+                            </div>
+                            <h4>Education Institutions Insurance</h4>
+                            <p>Risk protection solutions tailored for campuses, students, faculty, laboratories, transport fleets, and institutional assets.</p>
+                            <a href="14.html" class="profile-service-link">Explore Institutional Insurance <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="profile-service-card">
+                            <div class="profile-service-head">
+                                <span class="profile-service-num">15</span>
+                                <span class="profile-service-badge">School Profile</span>
+                            </div>
+                            <h4>SATS, PEN &amp; H-DISK Compliance</h4>
+                            <p>Operational support for Karnataka SATS, UDISE+ Permanent Education Number (PEN) &amp; APAAR IDs, and H-DISK digital record archiving.</p>
+                            <a href="15.html" class="profile-service-link">Explore Portal &amp; Digital Support <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- our services end -->
+
+        <!-- school profile & institutional scope (website integration) -->
+        <div class="bg py-120">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 mx-auto">
+                        <div class="site-heading text-center">
+                            <span class="site-title-tagline"><i class="far fa-school"></i> School Profile Coverage</span>
+                            <h2 class="site-title">School Profiles <span>We Build &amp; Strengthen</span></h2>
+                            <p>Across our website and advisory engagements, AYTAC supports institutions across every academic model, board pathway, and growth milestone.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-4">
+                        <div class="profile-stage-card">
+                            <span class="stage-tag">Early Years &amp; Foundation</span>
+                            <h4>Preschools &amp; Early Learning</h4>
+                            <p>Complete launch blueprints for modern preschools designed around child safety, joyful learning, and parent trust.</p>
+                            <ul class="profile-stage-list">
+                                <li><i class="fas fa-check-circle"></i><span>Site evaluation &amp; child-friendly campus layout</span></li>
+                                <li><i class="fas fa-check-circle"></i><span>Play-based curriculum &amp; classroom kits</span></li>
+                                <li><i class="fas fa-check-circle"></i><span>Educator hiring, training &amp; launch admissions</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="profile-stage-card">
+                            <span class="stage-tag">National &amp; International K–12</span>
+                            <h4>Day &amp; Residential K–12 Schools</h4>
+                            <p>Turnkey academic, infrastructural, and governance setup aligned with leading Indian and international education boards.</p>
+                            <ul class="profile-stage-list">
+                                <li><i class="fas fa-check-circle"></i><span>CBSE, ICSE, Cambridge (IGCSE), IB &amp; State Board readiness</span></li>
+                                <li><i class="fas fa-check-circle"></i><span>Smart Education ERP, LMS, Robotics &amp; STEM labs</span></li>
+                                <li><i class="fas fa-check-circle"></i><span>Licensing, SATS/PEN compliance &amp; annual audits</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="profile-stage-card">
+                            <span class="stage-tag">Scale, Mergers &amp; Turnaround</span>
+                            <h4>Established School Transformation</h4>
+                            <p>Targeted interventions for existing schools aiming to upgrade educational quality, operational efficiency, and brand positioning.</p>
+                            <ul class="profile-stage-list">
+                                <li><i class="fas fa-check-circle"></i><span>Academic audit &amp; leadership mentoring</span></li>
+                                <li><i class="fas fa-check-circle"></i><span>Admission growth &amp; parent outreach campaigns</span></li>
+                                <li><i class="fas fa-check-circle"></i><span>Institutional mergers, expansion &amp; B.Ed. staffing</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- school profile coverage end -->
+
+        <!-- our working approach (choose-area style) -->
+        <div class="choose-area pt-80 pb-80">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="choose-content wow fadeInUp" data-wow-delay=".2s">
+                            <div class="choose-content-info">
+                                <div class="site-heading mb-0">
+                                    <span class="site-title-tagline"><i class="far fa-book-open-reader"></i> How We Work</span>
+                                    <h2 class="site-title text-white mb-10">Our Working <span>Approach</span></h2>
+                                </div>
+                                <div class="choose-content-wrap">
+                                    <div class="row g-4">
+                                        <div class="col-md-6">
+                                            <div class="choose-item">
+                                                <div class="choose-item-icon">
+                                                    <img src="assets/img/icon/teacher-2.svg" alt="">
+                                                </div>
+                                                <div class="choose-item-info">
+                                                    <h4>ASSESS</h4>
+                                                    <p>Understand the institution’s vision, needs, context and priorities.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="choose-item">
+                                                <div class="choose-item-icon">
+                                                    <img src="assets/img/icon/course-material.svg" alt="">
+                                                </div>
+                                                <div class="choose-item-info">
+                                                    <h4>PLAN</h4>
+                                                    <p>Develop a practical roadmap, scope of work and implementation priorities.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="choose-item">
+                                                <div class="choose-item-icon">
+                                                    <img src="assets/img/icon/online-course.svg" alt="">
+                                                </div>
+                                                <div class="choose-item-info">
+                                                    <h4>EVALUATE</h4>
+                                                    <p>Identify constraints, dependencies and potential risks early.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="choose-item">
+                                                <div class="choose-item-icon">
+                                                    <img src="assets/img/icon/money.svg" alt="">
+                                                </div>
+                                                <div class="choose-item-info">
+                                                    <h4>EXECUTE</h4>
+                                                    <p>Support implementation with a structured, collaborative approach.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="choose-img wow fadeInRight" data-wow-delay=".2s">
+                            <img src="assets/img/choose/01.jpg" alt="AYTAC Working Approach">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- working approach end -->
+
+        <!-- counter area -->
+        <div class="counter-area pb-60 pt-60">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-3 col-sm-6">
+                        <div class="counter-box">
+                            <div class="icon">
+                                <img src="assets/img/icon/course.svg" alt="">
+                            </div>
+                            <div>
+                                <span class="counter" data-count="+" data-to="100" data-speed="2500">100</span>
+                                <h6 class="title">+ Schools Onboarded</h6>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-sm-6">
+                        <div class="counter-box">
+                            <div class="icon">
+                                <img src="assets/img/icon/graduation.svg" alt="">
+                            </div>
+                            <div>
+                                <span class="counter" data-count="+" data-to="87" data-speed="2500">87</span>
+                                <h6 class="title">% Mergers</h6>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-sm-6">
+                        <div class="counter-box">
+                            <div class="icon">
+                                <img src="assets/img/icon/award.svg" alt="">
+                            </div>
+                            <div>
+                                <span class="counter" data-count="+" data-to="5" data-speed="2500">5</span>
+                                <h6 class="title">Positive Rating</h6>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-sm-6">
+                        <div class="counter-box">
+                            <div class="icon">
+                                <img src="assets/img/icon/teacher.svg" alt="">
+                            </div>
+                            <div>
+                                <span class="counter" data-count="+" data-to="30000" data-speed="2500">30000</span>
+                                <h6 class="title">+ Staffing Support</h6>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- counter area end -->
+
+        <!-- who we support & why work with aytac -->
+        <div class="bg py-120">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <div class="profile-list-card">
+                            <h3>Who We Support</h3>
+                            <ul class="profile-check-list">
+                                <li><i class="fas fa-check-circle"></i><span>Aspiring education entrepreneurs and school promoters</span></li>
+                                <li><i class="fas fa-check-circle"></i><span>Existing preschools and K–12 schools</span></li>
+                                <li><i class="fas fa-check-circle"></i><span>Trusts, societies and education-focused organisations</span></li>
+                                <li><i class="fas fa-check-circle"></i><span>School leadership teams seeking improvement and operational support</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="profile-list-card">
+                            <h3>Why Work With AYTAC</h3>
+                            <ul class="profile-check-list">
+                                <li><i class="fas fa-check-circle"></i><span>A coordinated point of support across multiple school-development needs</span></li>
+                                <li><i class="fas fa-check-circle"></i><span>Solutions shaped around each institution’s goals and context</span></li>
+                                <li><i class="fas fa-check-circle"></i><span>Practical planning that considers academic, operational and infrastructure requirements</span></li>
+                                <li><i class="fas fa-check-circle"></i><span>Support from concept development through improvement and ongoing institutional development</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- who we support & why work with aytac end -->
+
+        <!-- partner for every stage & contact brochure card -->
+        <div class="py-120">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                        <div class="profile-contact-table-card">
+                            <div class="site-heading text-center mb-3">
+                                <span class="site-title-tagline"><i class="far fa-handshake"></i> Let’s Build Better Learning Environments</span>
+                                <h2 class="site-title">A Partner for Every Stage of <span>Your School’s Journey</span></h2>
+                                <p class="mt-2">
+                                    From the first idea to a stronger, better-managed institution, AYTAC brings together planning, consultancy and implementation support to help education leaders move forward.
+                                </p>
+                            </div>
+
+                            <div class="profile-contact-grid">
+                                <div class="profile-contact-cell">
+                                    <span>Main Mobile</span>
+                                    <a href="tel:+917019801024">+91 70198 01024</a>
+                                </div>
+                                <div class="profile-contact-cell">
+                                    <span>Office</span>
+                                    <a href="tel:+919008485628">+91 90084 85628</a>
+                                </div>
+                                <div class="profile-contact-cell">
+                                    <span>Email</span>
+                                    <p><a href="mailto:info@aytac.in">info@aytac.in</a> | <a href="mailto:bhaskar@aytac.in">bhaskar@aytac.in</a></p>
+                                </div>
+                                <div class="profile-contact-cell">
+                                    <span>Website</span>
+                                    <a href="https://www.aytac.in" target="_blank" rel="noopener">www.aytac.in</a>
+                                </div>
+                                <div class="profile-contact-cell is-full">
+                                    <span>Office Address</span>
+                                    <p>No. 786, 1st Floor, 2nd D Cross, 8th Main, 3rd Block, 4th Stage, Basaveshwaranagar, Bengaluru – 560079, Karnataka, India</p>
+                                </div>
+                            </div>
+
+                            <div class="profile-closing-motto">
+                                AYTAC Global Educational Solutions Pvt. Ltd. — Your partner in school development.
+                            </div>
+
+                            <div class="text-center mt-4">
+                                <a href="contact.html" class="theme-btn">Schedule a Consultation <i class="fas fa-arrow-right-long"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- partner & contact end -->
+
+    </main>
+
+
+    <!-- footer area -->
+    <footer class="footer-area">
+        <div class="footer-shape">
+            <img src="assets/img/shape/03.png" alt="">
+        </div>
+        <div class="footer-widget">
+            <div class="container">
+                <div class="row footer-widget-wrapper pt-100 pb-70">
+                    <div class="col-md-4 col-lg-2">
+                        <div class="footer-widget-box list">
+                            <h4 class="footer-widget-title">Quick Links</h4>
+                            <ul class="footer-list">
+                                <li><a href="index.html"><i class="fas fa-caret-right"></i> Home</a></li>
+                                <li><a href="about.html"><i class="fas fa-caret-right"></i> About Us</a></li>
+                                <li><a href="profile.html"><i class="fas fa-caret-right"></i> Profile</a></li>
+                                <li><a href="careers.html"><i class="fas fa-caret-right"></i> Careers</a></li>
+                                <li><a href="blog.html"><i class="fas fa-caret-right"></i> News &amp; Blog</a></li>
+                                <li><a href="faq.html"><i class="fas fa-caret-right"></i> FAQ's</a></li>
+                                <li><a href="contact.html"><i class="fas fa-caret-right"></i> Contact</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-8 col-lg-6">
+                        <div class="footer-widget-box list">
+                            <h4 class="footer-widget-title">Services</h4>
+                            <ul class="footer-list footer-list-2col">
+                                <li><a href="1.html"><i class="fas fa-caret-right"></i> School Establishment</a></li>
+                                <li><a href="2.html"><i class="fas fa-caret-right"></i> School Improvement</a></li>
+                                <li><a href="3.html"><i class="fas fa-caret-right"></i> School Management</a></li>
+                                <li><a href="4.html"><i class="fas fa-caret-right"></i> School Affiliation</a></li>
+                                <li><a href="11.html"><i class="fas fa-caret-right"></i> School Trip</a></li>
+                                <li><a href="12.html"><i class="fas fa-caret-right"></i> Educational Software (ERP)</a></li>
+                                <li><a href="13.html"><i class="fas fa-caret-right"></i> Robotic Classes</a></li>
+                                <li><a href="5.html"><i class="fas fa-caret-right"></i> New School Turn-key Project</a></li>
+                                <li><a href="6.html"><i class="fas fa-caret-right"></i> School Training Support</a></li>
+                                <li><a href="8.html"><i class="fas fa-caret-right"></i> Teacher Recruitment Service</a></li>
+                                <li><a href="9.html"><i class="fas fa-caret-right"></i> School Audit and Compliance</a></li>
+                                <li><a href="7.html"><i class="fas fa-caret-right"></i> School Project Finance</a></li>
+                                <li><a href="10.html"><i class="fas fa-caret-right"></i> Branding and Marketing</a></li>
+                                <li><a href="14.html"><i class="fas fa-caret-right"></i> Education Institutions Insurance</a></li>
+                                <li><a href="school-licensing.html"><i class="fas fa-caret-right"></i> School Licensing</a></li>
+                                <li><a href="15.html"><i class="fas fa-caret-right"></i> Other Services</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-md-12 col-lg-4">
+                        <div class="footer-widget-box list">
+                            <h4 class="footer-widget-title">Address</h4>
+                            <div class="footer-newsletter">
+                                <ul class="footer-contact">
+                                    <li><i class="far fa-map-marker-alt"></i>No 786, 1st floor, 2nd D cross, <br> 8th
+                                        main, 3rd block, 4th stage, <br> Basaweshwaranagar, Bangalore 560079 </li>
+                                    <li><a href="tel:+919008485628"><i class="far fa-phone"></i>Office: +91 90084 85628</a></li>
+                                    <li><a href="tel:+917019801024"><i class="far fa-phone"></i>+91 7019801024</a></li>
+                                    <li><a href="mailto:info@aytac.in"><i class="far fa-envelope"></i>info@aytac.in</a></li>
+                                    <li><a href="mailto:bhaskar@aytac.in"><i class="far fa-envelope"></i>bhaskar@aytac.in</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <div class="container">
+                <div class="copyright-wrapper">
+                    <div class="row">
+                        <div class="col-md-6 align-self-center">
+                            <p class="copyright-text">
+                                &copy; Copyright <span id="date"></span> <a href="#"> AYTAC </a> All Rights Reserved.
+                                <br> Powered By <a href="https://www.digitalpandalabs.com/" target="_blank" rel="noopener">Digital Panda Labs</a>
+                            </p>
+                        </div>
+                        <div class="col-md-6 align-self-center">
+                            <ul class="footer-social">
+                                <li><a href="https://www.facebook.com/profile.php?id=61563606106497"><i
+                                            class="fab fa-facebook-f"></i></a></li>
+                                <li><a href="https://www.instagram.com/aytacglobaleducational/"><i
+                                            class="fab fa-instagram"></i></a></li>
+                                <li><a href="https://www.linkedin.com/in/aytac-global-educational-solutions-1118112ba"><i
+                                            class="fab fa-linkedin-in"></i></a></li>
+                                <li><a href="https://twitter.com/aytacages"><i class="fab fa-x-twitter"></i></a></li>
+                                <li><a href="https://wa.me/917019801024"><i class="fab fa-whatsapp"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- footer area end -->
+
+
+    <!-- sticky whatsapp -->
+    <a href="https://wa.me/917019801024" target="_blank" rel="noopener" class="sticky-whatsapp" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+    <!-- sticky whatsapp end -->
+
+    <a href="#" id="scroll-top"><i class="far fa-arrow-up-from-arc"></i></a>
+
+
+    <!-- js -->
+    <script src="assets/js/jquery-3.7.1.min.js"></script>
+    <script src="assets/js/modernizr.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/imagesloaded.pkgd.min.js"></script>
+    <script src="assets/js/jquery.magnific-popup.min.js"></script>
+    <script src="assets/js/isotope.pkgd.min.js"></script>
+    <script src="assets/js/jquery.appear.min.js"></script>
+    <script src="assets/js/jquery.easing.min.js"></script>
+    <script src="assets/js/owl.carousel.min.js"></script>
+    <script src="assets/js/counter-up.js"></script>
+    <script src="assets/js/wow.min.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
